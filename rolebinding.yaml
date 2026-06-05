@@ -1,0 +1,14 @@
+apiVersion: rback.authorization.k8s.io/v1
+kind: Rolebinding
+metadata:
+  name: Rolebinding
+  namespace: dev
+subjects: 
+  - kind: User
+    name: kalyan
+    namespace: dev
+    apiGroups: rback.authorization.k8s.io/v1
+roleRef:
+  apiGroups: rback.authorization.k8s.io/v1
+  kind: Role
+  name: rback   
